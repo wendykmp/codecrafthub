@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "target_date": "2025-12-31",
+    "status": "Not Started",
+    "description": "Learn Python fundamentals",
+    "name": "Python Basics"
+  }
+]
